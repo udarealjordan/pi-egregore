@@ -6,6 +6,8 @@ This file records source-workspace increments. It is not a published-release ann
 
 ### Current pending source work
 
+- The suite provides `/sid` on every synced machine: it copies the current session's ID for `pi --resume` or a bug report, and still prints the ID when the host has no clipboard. It replaces a Mac-only personal extension, and `sid` joins `egregoreSync.requiredCommands`, so a release that loses the command cannot activate.
+
 - Removed Composer microphone dictation entirely: no `/dictate`, rail control, recording, transcription or model download. Notification sounds are unchanged.
 
 - The live Composer editor path (Egregore's own `ComposerEditor`, used when the host editor is not dressed) kept its own two-cell inner padding, so its draft still sat one column right of framed message text after the dressed path was fixed. Both paths now give the editor one inner cell inside the frame's rail, so every Composer starts its draft on column 2 with the text of a framed message. Mouse mapping and copy selection follow the new column.
